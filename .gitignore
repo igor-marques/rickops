@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Generated build artefacts
+/build/
+/dist/
+
+# Local media and copyrighted material
+# Keep copyrighted lyrics, audio, video and other media external
+# to the repository. Users must supply material they may lawfully use.
+local-media/
+local-data/
+
+# Local experiment outputs
+outputs/
