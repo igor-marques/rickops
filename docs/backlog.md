@@ -83,6 +83,7 @@ Investigate emerging technologies and unconventional approaches to software deve
 - Mojo.
 - Lean and formal verification.
 - Rattle.
+- Blood (memory-safe systems programming, built-in verification, self-hosting compiler, native and WebAssembly compilation).
 - AI-assisted and AI-oriented programming approaches.
 - Domain-specific languages.
 - Esoteric programming languages.
