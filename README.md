@@ -30,7 +30,7 @@ Each programming language or computing environment begins with the same fundamen
 
 | Challenge | Objective | Status |
 |---|---|---|
-| v1 | Hardcoded text output | Planned |
+| v1 | Hardcoded text output | Defined |
 | v2 | Read text from a local file | Proposed |
 | v3 | Interactive line advancement | Proposed |
 | v4 | Missing-word guessing game | Proposed |
@@ -41,6 +41,12 @@ Future experiments may involve multimedia processing, graphical interfaces, netw
 These are possibilities, not commitments.
 
 Detailed functional specifications will be maintained separately as the project evolves.
+
+## Implementations
+
+| Language | Challenge | Status | Documentation |
+| --- | --- | --- | --- |
+| Rust | v1 | Complete | [Hello, Rick!](implementations/rust/v1/README.md) |
 
 ## Repository organisation
 

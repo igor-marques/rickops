@@ -146,6 +146,52 @@ Copyrighted media and other externally supplied resources should remain separate
 
 Credentials, private information and sensitive configuration must not be committed.
 
+## Validation
+
+Shared functional validators may be maintained in a root-level
+`validation/` directory, organised by challenge identifier.
+
+For example:
+
+```text
+validation/
+├── README.md
+└── v1/
+    ├── validate.sh
+    └── self-test.sh
+```
+
+Shared validators should evaluate observable behaviour against the
+corresponding functional specification without depending on a particular
+programming language.
+
+Implementation-specific validation scripts may be maintained within
+the corresponding challenge directory, typically under `scripts/`.
+
+These scripts may perform language-specific checks, build the
+application and invoke the shared functional validator.
+
+Validator self-tests may be included to verify that validation tools
+correctly distinguish successful and unsuccessful implementations.
+
+Validation scripts should:
+
+- Be maintained as version-controlled source files.
+- Report validation failures clearly.
+- Return meaningful exit codes where supported.
+- Avoid modifying application source files.
+- Keep generated validation artefacts outside version control.
+- Document requirements, assumptions and limitations.
+
+Automated validation is encouraged but is not mandatory for every
+computing environment. Alternative approaches may be used where
+appropriate.
+
+Passing automated checks does not necessarily establish compliance
+with every functional requirement. Requirements that cannot be
+verified automatically should be assessed through source inspection
+or other suitable methods.
+
 ## Evolution
 
 These conventions may evolve as RickOps explores additional languages, toolchains, architectures and computing environments.
