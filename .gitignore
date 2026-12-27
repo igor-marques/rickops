@@ -13,8 +13,8 @@ Thumbs.db
 !.env.example
 
 # Generated build artefacts
-/build/
-/dist/
+build/
+dist/
 
 # Local media and copyrighted material
 # Keep copyrighted lyrics, audio, video and other media external
