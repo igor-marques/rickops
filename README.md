@@ -46,8 +46,9 @@ Detailed functional specifications will be maintained separately as the project 
 
 | Language | Challenge | Status | Documentation |
 | --- | --- | --- | --- |
-| Rust | v1 | Complete | [Hello, Rick!](implementations/rust/v1/README.md) |
+| Rust | v1 | Complete | [Implementation](implementations/rust/v1/README.md) |
 | Python | v1 | Complete | [Implementation](implementations/python/v1/README.md) |
+| C | v1 | Complete | [Implementation](implementations/c/v1/README.md) |
 
 ## Repository organisation
 
