@@ -50,6 +50,7 @@ Detailed functional specifications will be maintained separately as the project 
 | Python | v1 | Complete | [Implementation](implementations/python/v1/README.md) |
 | C | v1 | Complete | [Implementation](implementations/c/v1/README.md) |
 | Bash | v1 | Complete | [Implementation](implementations/bash/v1/README.md) |
+| Go | v1 | Complete | [Implementation](implementations/go/v1/README.md) |
 
 ## Repository organisation
 
